@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tilawat Policy | LIC Insurance Advisor</title>
+
+<meta name="description"
+content="Tilawat Policy - LIC Insurance Advisor. Life Insurance, Savings, Child Future and Retirement Planning.">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --navy:#031426;
+    --navy2:#092c4d;
+    --gold:#f5c542;
+    --white:#ffffff;
+    --gray:#b9c6d5;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f7fa;
+    color:#152337;
+    line-height:1.6;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:15px 6%;
+
+    background:rgba(3,20,38,.96);
+    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid rgba(245,197,66,.35);
+}
+
+.logo{
+    font-size:26px;
+    font-weight:900;
+    color:var(--gold);
+}
+
+.logo span{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    gap:28px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+nav ul li a:hover{
+    color:var(--gold);
+}
+
+.nav-call{
+    background:var(--gold);
+    color:#031426 !important;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+
+    padding:130px 6% 70px;
+
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+
+    align-items:center;
+
+    gap:45px;
+
+    color:white;
+
+    background:
+    radial-gradient(
+        circle at 80% 30%,
+        rgba(245,197,66,.18),
+        transparent 35%
+    ),
+    linear-gradient(
+        135deg,
+        #031426,
+        #092c4d
+    );
+}
+
+.small-title{
+    color:var(--gold);
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-size:clamp(45px,6vw,78px);
+    line-height:1.05;
+    margin-bottom:22px;
+}
+
+.hero h1 span{
+    color:var(--gold);
+}
+
+.hero-text{
+    max-width:650px;
+    color:var(--gray);
+    font-size:18px;
+    margin-bottom:28px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 24px;
+    margin:5px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:800;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:#031426;
+}
+
+.btn-outline{
+    border:1px solid var(--gold);
+    color:var(--gold);
+}
+
+/* ================= PREMIUM PHOTO ================= */
+
+.photo-card{
+    position:relative;
+
+    max-width:500px;
+
+    margin:auto;
+
+    padding:8px;
+
+    border-radius:32px;
+
+    background:
+    linear-gradient(
+        145deg,
+        #f5c542,
+        #c99318
+    );
+
+    box-shadow:
+    0 30px 75px rgba(0,0,0,.55);
+
+    overflow:hidden;
+}
+
+.photo-card img{
+    width:100%;
+    height:570px;
+
+    display:block;
+
+    object-fit:cover;
+    object-position:center top;
+
+    border-radius:25px;
+}
+
+.photo-info{
+    position:absolute;
+
+    left:25px;
+    right:25px;
+    bottom:22px;
+
+    padding:15px;
+
+    text-align:center;
+
+    color:white;
+
+    background:rgba(3,20,38,.95);
+
+    border:1px solid var(--gold);
+
+    border-radius:16px;
+}
+
+.photo-info strong{
+    display:block;
+
+    color:var(--gold);
+
+    font-family:Georgia,serif;
+
+    font-size:25px;
+}
+
+/* ================= TRUST BAR ================= */
+
+.trust{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    padding:25px 6%;
+
+    background:white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+}
+
+.trust-box{
+    text-align:center;
+    padding:15px;
+}
+
+.trust-icon{
+    font-size:30px;
+}
+
+.trust-box strong{
+    display:block;
+    color:#082847;
+    font-size:17px;
+}
+
+.trust-box span{
+    color:#718092;
+    font-size:14px;
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+    padding:85px 6%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title small{
+    color:#a27b00;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    margin-top:8px;
+
+    color:#06203a;
+
+    font-family:Georgia,serif;
+
+    font-size:43px;
+}
+
+/* ================= SERVICES ================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.card{
+    background:white;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    border:1px solid #e1e7ee;
+
+    box-shadow:
+    0 12px 35px rgba(6,26,48,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+
+    border-color:var(--gold);
+
+    box-shadow:
+    0 20px 45px rgba(6,26,48,.15);
+}
+
+.card-icon{
+    font-size:38px;
+}
+
+.card h3{
+    color:#082847;
+    margin:12px 0 8px;
+}
+
+.card p{
+    color:#667588;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    background:#061a2f;
+    color:white;
+}
+
+.about-grid{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+}
+
+.about h2{
+    font-family:Georgia,serif;
+    font-size:45px;
+    margin:10px 0 20px;
+}
+
+.about h2 span{
+    color:var(--gold);
+}
+
+.about p{
+    color:#c3cfdb;
+    margin-bottom:15px;
+}
+
+.points{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:25px;
+}
+
+.point{
+    background:#0d2d4b;
+
+    padding:15px;
+
+    border-left:3px solid var(--gold);
+
+    border-radius:9px;
+}
+
+/* ================= WHY US ================= */
+
+.why{
+    background:white;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.why-card{
+    text-align:center;
+    padding:30px;
+
+    border-radius:20px;
+
+    background:#f8fafc;
+
+    border:1px solid #e2e8f0;
+}
+
+.why-card .big-icon{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.why-card h3{
+    color:#082847;
+    margin-bottom:8px;
+}
+
+.why-card p{
+    color:#667588;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    margin:0 6%;
+    padding:65px 30px;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    color:white;
+
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(245,197,66,.18),
+        transparent 65%
+    ),
+    linear-gradient(
+        135deg,
+        #031426,
+        #092c4d
+    );
+}
+
+.cta h2{
+    font-family:Georgia,serif;
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.cta p{
+    color:#c1cedb;
+    margin-bottom:20px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    background:#eef2f6;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.contact-box{
+    background:white;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 12px 35px rgba(6,26,48,.08);
+}
+
+.contact-box h3{
+    color:#082847;
+    margin-bottom:20px;
+}
+
+.contact-item{
+    margin:18px 0;
+}
+
+.contact-item b{
+    display:block;
+    color:#a27b00;
+}
+
+.contact-item a{
+    color:#142337;
+    text-decoration:none;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#020a13;
+
+    color:#9ba9b8;
+
+    text-align:center;
+
+    padding:35px 6%;
+}
+
+footer strong{
+    color:var(--gold);
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:60px;
+    height:60px;
+
+    background:#25d366;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    font-size:29px;
+
+    z-index:999;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.3);
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:850px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero{
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        padding-top:120px;
+    }
+
+    .hero-text{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .photo-card{
+        max-width:390px;
+    }
+
+    .photo-card img{
+        height:450px;
+    }
+
+    .trust{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .cards,
+    .about-grid,
+    .contact-grid,
+    .why-grid{
+        grid-template-columns:1fr;
+    }
+
+    .points{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2,
+    .about h2,
+    .cta h2{
+        font-size:34px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+<div class="logo">
+Tilawat <span>Policy</span>
+</div>
+
+<ul>
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+<li>
+<a href="#plans">Plans</a>
+</li>
+
+<li>
+<a href="#about">About</a>
+</li>
+
+<li>
+<a href="#contact">Contact</a>
+</li>
+
+</ul>
+
+<a
+class="nav-call"
+href="tel:9887727236">
+
+Call Now
+
+</a>
+
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<section
+class="hero"
+id="home">
+
+<div>
+
+<div class="small-title">
+TILAWAT POLICY
+</div>
+
+<h1>
+
+Secure Your
+<span>Tomorrow</span>
+Today.
+
+</h1>
+
+<p class="hero-text">
+
+Welcome to <strong>Tilawat Policy</strong> —
+Life Insurance, Savings,
+Child Future Planning और
+Retirement Planning के लिए
+professional guidance.
+
+</p>
+
+
+<a
+class="btn btn-gold"
+href="tel:9887727236">
+
+☎ 9887727236
+
+</a>
+
+
+<a
+class="btn btn-outline"
+href="https://wa.me/919887727236">
+
+💬 WhatsApp
+
+</a>
+
+</div>
+
+
+<!-- PREMIUM PHOTO -->
+
+<div class="photo-card">
+
+<img
+src="rakesh-premium.jpg"
+alt="Rakesh Tilawat - Tilawat Policy">
+
+<div class="photo-info">
+
+<strong>
+Rakesh Tilawat
+</strong>
+
+LIC Insurance Advisor
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= TRUST ================= -->
+
+<div class="trust">
+
+
+<div class="trust-box">
+
+<div class="trust-icon">
+🛡️
+</div>
+
+<strong>
+Trusted Guidance
+</strong>
+
+<span>
+Personal Support
+</span>
+
+</div>
+
+
+<div class="trust-box">
+
+<div class="trust-icon">
+📋
+</div>
+
+<strong>
+Right Planning
+</strong>
+
+<span>
+Simple Consultation
+</span>
+
+</div>
+
+
+<div class="trust-box">
+
+<div class="trust-icon">
+🤝
+</div>
+
+<strong>
+Easy Consultation
+</strong>
+
+<span>
+Clear Guidance
+</span>
+
+</div>
+
+
+<div class="trust-box">
+
+<div class="trust-icon">
+☎️
+</div>
+
+<strong>
+Direct Contact
+</strong>
+
+<span>
+Call or WhatsApp
+</span>
+
+</div>
+
+
+</div>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section id="plans">
+
+
+<div class="section-title">
+
+<small>
+OUR SERVICES
+</small>
+
+<h2>
+Tilawat Policy Solutions
+</h2>
+
+</div>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<div class="card-icon">
+🛡️
+</div>
+
+<h3>
+Life Insurance
+</h3>
+
+<p>
+परिवार की financial security और
+future protection के लिए planning.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+🎓
+</div>
+
+<h3>
+Child Future Plan
+</h3>
+
+<p>
+बच्चों की education और future goals
+के लिए long-term planning.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+🌅
+</div>
+
+<h3>
+Retirement Plan
+</h3>
+
+<p>
+Retirement के बाद financial
+independence के लिए planning.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+💰
+</div>
+
+<h3>
+Savings Plan
+</h3>
+
+<p>
+Regular savings और long-term
+financial goals पर guidance.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+❤️
+</div>
+
+<h3>
+Family Protection
+</h3>
+
+<p>
+परिवार की financial protection को
+मजबूत करने की planning.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+📊
+</div>
+
+<h3>
+Financial Guidance
+</h3>
+
+<p>
+आपकी जरूरत और goals के अनुसार
+insurance options समझें.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section
+class="about"
+id="about">
+
+<div class="about-grid">
+
+
+<div>
+
+<div class="small-title">
+ABOUT TILAWAT POLICY
+</div>
+
+<h2>
+
+Meet
+<span>
+Rakesh Tilawat
+</span>
+
+</h2>
+
+
+<p>
+
+Rakesh Tilawat, LIC Insurance Advisor,
+का उद्देश्य clients को उनकी जरूरत और
+financial goals के अनुसार insurance
+planning को आसान भाषा में समझाना है।
+
+</p>
+
+
+<p>
+
+Life protection, children's education,
+savings और retirement planning के लिए
+personal guidance उपलब्ध है।
+
+</p>
+
+
+<div class="points">
+
+<div class="point">
+✓ Personal Guidance
+</div>
+
+<div class="point">
+✓ Easy Consultation
+</div>
+
+<div class="point">
+✓ Family Protection
+</div>
+
+<div class="point">
+✓ Future Planning
+</div>
+
+</div>
+
+</div>
+
+
+<div class="photo-card">
+
+<img
+src="rakesh-premium.jpg"
+alt="Rakesh Tilawat">
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- ================= WHY TILAWAT POLICY ================= -->
+
+<section class="why">
+
+<div class="section-title">
+
+<small>
+WHY TILAWAT POLICY
+</small>
+
+<h2>
+Professional Guidance
+</h2>
+
+</div>
+
+
+<div class="why-grid">
+
+
+<div class="why-card">
+
+<div class="big-icon">
+🎯
+</div>
+
+<h3>
+Goal Based Planning
+</h3>
+
+<p>
+आपके future goals को ध्यान में रखकर
+planning पर guidance.
+</p>
+
+</div>
+
+
+<div class="why-card">
+
+<div class="big-icon">
+🤝
+</div>
+
+<h3>
+Personal Support
+</h3>
+
+<p>
+Insurance से जुड़ी जानकारी को
+सरल भाषा में समझने में मदद.
+</p>
+
+</div>
+
+
+<div class="why-card">
+
+<div class="big-icon">
+🔐
+</div>
+
+<h3>
+Future Protection
+</h3>
+
+<p>
+परिवार और future financial needs
+के लिए protection planning.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<div class="cta">
+
+<h2>
+अपने Future को आज ही Plan करें
+</h2>
+
+<p>
+Tilawat Policy से insurance planning के
+बारे में जानकारी प्राप्त करें।
+</p>
+
+<a
+class="btn btn-gold"
+href="tel:9887727236">
+
+☎ Talk to Rakesh
+
+</a>
+
+<a
+class="btn btn-outline"
+href="https://wa.me/919887727236">
+
+💬 WhatsApp
+
+</a>
+
+</div>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section
+class="contact"
+id="contact">
+
+
+<div class="section-title">
+
+<small>
+GET IN TOUCH
+</small>
+
+<h2>
+Contact Tilawat Policy
+</h2>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-box">
+
+<h3>
+Rakesh Tilawat
+</h3>
+
+
+<div class="contact-item">
+
+<b>
+📞 Mobile
+</b>
+
+<a href="tel:9887727236">
+
+9887727236
+
+</a>
+
+</div>
+
+
+<div class="contact-item">
+
+<b>
+✉️ Email
+</b>
+
+<a
+href="mailto:TilawatLIC2022@gmail.com">
+
+TilawatLIC2022@gmail.com
+
+</a>
+
+</div>
+
+
+<div class="contact-item">
+
+<b>
+💼 Profession
+</b>
+
+LIC Insurance Advisor
+
+</div>
+
+
+<a
+class="btn btn-gold"
+href="https://wa.me/919887727236">
+
+WhatsApp Me
+
+</a>
+
+</div>
+
+
+<div class="contact-box">
+
+<h3>
+Quick Enquiry
+</h3>
+
+<p style="color:#667588">
+
+Insurance planning के बारे में
+बात करने के लिए सीधे Call या
+WhatsApp करें।
+
+</p>
+
+<br>
+
+
+<a
+class="btn btn-gold"
+href="tel:9887727236">
+
+☎ Call Now
+
+</a>
+
+
+<a
+class="btn btn-outline"
+style="color:#9a7400;border-color:#9a7400"
+href="mailto:TilawatLIC2022@gmail.com">
+
+✉ Email
+
+</a>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+© 2026
+
+<strong>
+Tilawat Policy
+</strong>
+
+•
+
+Rakesh Tilawat
+
+•
+
+LIC Insurance Advisor
+
+•
+
+All Rights Reserved
+
+</footer>
+
+
+<!-- ================= WHATSAPP ================= -->
+
+<a
+class="whatsapp"
+href="https://wa.me/919887727236"
+aria-label="WhatsApp">
+
+☏
+
+</a>
+
+
+</body>
+</html>
